@@ -3,8 +3,8 @@
   "short_name": "Minho Song",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#f7f3ea",
-  "theme_color": "#f7f3ea",
+  "background_color": "#fafbf8",
+  "theme_color": "#fafbf8",
   "icons": [
     {
       "src": "site-icon-192.png",
