@@ -153,6 +153,8 @@ section h2 + p, .entries, .year { margin-top: 1.1rem; }
 .authors, .venue { max-width: none; }
 .authors, .events .venue { margin-top: .2rem; }
 .venue { color: var(--meta); margin-top: .05rem; font-variant-numeric: lining-nums; }
+.venue .term, .venue a { white-space: nowrap; }
+.venue a { margin-inline-start: .45em; }
 .other p, .events .venue + p { margin-top: .55rem; }
 .other a, .events p a { display: inline-block; }
 .events .entries { gap: 1.65rem; }
