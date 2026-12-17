@@ -72,7 +72,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 
 p, h1, h2, h3, ul { margin: 0; padding: 0; }
 p { max-width: 67ch; text-wrap: pretty; }
-p + p, .not-found h1 + p { margin-top: .85em; }
+p + p, main h1 + p { margin-top: .85em; }
 h1, h2, h3, .title { font-weight: 600; line-height: 1.32; text-wrap: balance; }
 h1 { font-size: 2rem; }
 h2 { font-size: 1.4rem; }
@@ -154,6 +154,7 @@ section h2 + p, .entries, .year { margin-top: 1.1rem; }
 .authors, .events .venue { margin-top: .2rem; }
 .venue { color: var(--meta); margin-top: .05rem; font-variant-numeric: lining-nums; }
 .other p, .events .venue + p { margin-top: .55rem; }
+.other a, .events p a { display: inline-block; }
 .events .entries { gap: 1.65rem; }
 .events li > p:last-child { font-size: 1.0625rem; max-width: 68ch; }
 
